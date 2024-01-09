@@ -28,3 +28,7 @@ The API is running on a free instance, which provides us with a limited number o
 1. Here's an alternative JavaScript version of the Foodish API which can be used -
 [🍲 Foodish.js 🍛](https://github.com/surhud004/Foodish_JS#readme)
 2. The API will be reinstated and running as expected on the first day of the next month.
+
+### How to migrate from v1 to v2
+1. Replace the Base URL in your application from `https://foodish-api.herokuapp.com/` to `https://foodish-api.com/`
+2. And that's all!
